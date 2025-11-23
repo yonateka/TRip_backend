@@ -1,0 +1,53 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django migration files
+*/migrations/*.py
+*/migrations/*.pyc
+# Except __init__.py
+!*/migrations/__init__.py
+
+# Django database files
+*.sqlite3
+
+# Logs
+*.log
+*.pot
+*.pyc
+
+# Media and static files
+media/
+staticfiles/
+
+# VS Code settings
+.vscode/
+
+# MacOS
+.DS_Store
+
+# PyCharm
+.idea/
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+nosetests.xml
+
+# Environments
+.env
+.env.*
+
+# Byte-compiled / temporary files
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
